@@ -1,0 +1,5 @@
+Model,CV_ROC_AUC,CV_Recall,CV_F1,Best_Params
+XGBoost (Tuned),0.999999007027761,0.9975119057545185,0.9987541967921117,"{""classifier__subsample"": 1.0, ""classifier__n_estimators"": 350, ""classifier__max_depth"": 3, ""classifier__learning_rate"": 0.06, ""classifier__colsample_bytree"": 1.0}"
+Gradient Boosting (Tuned),0.9999930551759544,1.0,0.9989913740469294,"{""classifier__subsample"": 0.8, ""classifier__n_estimators"": 150, ""classifier__max_depth"": 4, ""classifier__learning_rate"": 0.15}"
+LightGBM (Tuned),0.9999642864965088,0.9961125793163118,0.9978191913702965,"{""classifier__num_leaves"": 15, ""classifier__n_estimators"": 250, ""classifier__max_depth"": -1, ""classifier__learning_rate"": 0.06}"
+Random Forest (Tuned),0.9873170061088808,0.9984449108865905,0.9523901562717139,"{""classifier__n_estimators"": 300, ""classifier__min_samples_split"": 2, ""classifier__max_depth"": null}"

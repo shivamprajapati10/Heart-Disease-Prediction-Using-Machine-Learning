@@ -1,0 +1,15 @@
+{
+  "rows": 10000,
+  "columns": 20,
+  "feature_count": 19,
+  "numeric_features": 7,
+  "categorical_features": 12,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "class_0_count": 1961,
+  "class_1_count": 8039,
+  "class_0_pct": 19.61,
+  "class_1_pct": 80.39,
+  "imbalance_ratio": 4.1,
+  "total_iqr_outliers": 0
+}

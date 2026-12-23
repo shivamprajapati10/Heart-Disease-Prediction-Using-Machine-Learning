@@ -1,0 +1,13 @@
+Feature,Unique_Values
+sex,"0, 1"
+chest_pain_type,"0, 1, 2, 3"
+fasting_blood_sugar,"0, 1"
+resting_ecg,"0, 1, 2"
+exercise_angina,"0, 1"
+st_slope,"0, 1, 2"
+num_major_vessels,"0, 1, 2, 3"
+thalassemia,"1, 2, 3"
+smoking,"0, 1"
+diabetes,"0, 1"
+hypertension,"0, 1"
+family_history,"0, 1"

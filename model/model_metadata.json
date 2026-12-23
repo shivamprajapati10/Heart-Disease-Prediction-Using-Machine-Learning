@@ -1,0 +1,80 @@
+{
+  "model_name": "Gradient Boosting (Tuned)",
+  "classifier_class": "GradientBoostingClassifier",
+  "trained_at_utc": "2026-12-23T15:43:44.993710+00:00",
+  "python_version": "3.12.3",
+  "scikit_learn_version": "1.10.0",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.5.5",
+  "xgboost_version": "3.5.0",
+  "lightgbm_version": "4.7.0",
+  "random_state": 42,
+  "n_splits": 5,
+  "train_samples": 8000,
+  "test_samples": 2000,
+  "raw_features": [
+    "age",
+    "resting_bp",
+    "cholesterol",
+    "max_heart_rate",
+    "oldpeak",
+    "bmi",
+    "physical_activity",
+    "sex",
+    "chest_pain_type",
+    "fasting_blood_sugar",
+    "resting_ecg",
+    "exercise_angina",
+    "st_slope",
+    "num_major_vessels",
+    "thalassemia",
+    "smoking",
+    "diabetes",
+    "hypertension",
+    "family_history"
+  ],
+  "numeric_features": [
+    "age",
+    "resting_bp",
+    "cholesterol",
+    "max_heart_rate",
+    "oldpeak",
+    "bmi",
+    "physical_activity"
+  ],
+  "categorical_features": [
+    "sex",
+    "chest_pain_type",
+    "fasting_blood_sugar",
+    "resting_ecg",
+    "exercise_angina",
+    "st_slope",
+    "num_major_vessels",
+    "thalassemia",
+    "smoking",
+    "diabetes",
+    "hypertension",
+    "family_history"
+  ],
+  "encoded_feature_count": 38,
+  "best_params": {
+    "classifier__subsample": 0.8,
+    "classifier__n_estimators": 150,
+    "classifier__max_depth": 4,
+    "classifier__learning_rate": 0.15
+  },
+  "cv_metrics": {
+    "roc_auc": 0.9999930551759544,
+    "recall": 1.0,
+    "f1_score": 0.9989913740469294
+  },
+  "test_metrics": {
+    "accuracy": 0.999,
+    "balanced_accuracy": 0.9974489795918368,
+    "precision": 0.9987577639751553,
+    "recall": 1.0,
+    "f1_score": 0.9993784959602238,
+    "roc_auc": 0.9999984135445223,
+    "pr_auc": 0.9999996134925125
+  }
+}

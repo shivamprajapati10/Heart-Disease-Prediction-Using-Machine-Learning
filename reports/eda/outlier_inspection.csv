@@ -1,0 +1,8 @@
+Feature,Q1,Q3,IQR,Lower_Limit,Upper_Limit,Outlier_Count,Outlier_Pct
+age,36.0,72.0,36.0,-18.0,126.0,0,0.0
+resting_bp,112.0,157.0,45.0,44.5,224.5,0,0.0
+cholesterol,178.0,301.0,123.0,-6.5,485.5,0,0.0
+max_heart_rate,103.0,171.0,68.0,1.0,273.0,0,0.0
+oldpeak,1.5,4.5,3.0,-3.0,9.0,0,0.0
+bmi,22.2,34.0,11.8,4.5,51.7,0,0.0
+physical_activity,2.4,7.4,5.0,-5.1,14.9,0,0.0

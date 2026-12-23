@@ -1,0 +1,8 @@
+Feature,R_Squared,VIF,Multicollinearity_Flag
+cholesterol,0.0013,1.0013,Low (<=5)
+bmi,0.0009,1.0009,Low (<=5)
+age,0.0008,1.0008,Low (<=5)
+oldpeak,0.0007,1.0007,Low (<=5)
+resting_bp,0.0006,1.0006,Low (<=5)
+physical_activity,0.0006,1.0006,Low (<=5)
+max_heart_rate,0.0004,1.0004,Low (<=5)
